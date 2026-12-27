@@ -1,29 +1,11 @@
-# Hi there 👋 I'm Kaushal Madani
+# Kaushal Madani
 
-Welcome to my GitHub profile! I’m passionate about building scalable systems, driving observability, and improving developer workflows.
+Principal Engineer and Team Lead at [Middleware](https://middleware.io), an observability platform.
 
-## 🚀 What I Do
+I work with the engineering team on complex features and production problems, and set the standards we build to.
 
-- **Cloud-Native Engineering:** I specialize in Go, Docker, Kubernetes, React, and PostgreSQL to build and scale modern applications.
-- **Observability Advocate:** Dedicated to creating robust observability solutions for both applications and infrastructure.
-- **Automation & Infrastructure:** I love working at the intersection of DevOps, automation, and cloud platforms.
+**Works with:** Go, React, Node.js, ClickHouse, Kubernetes, AWS, OpenTelemetry
 
-## 🛠️ Tech Stack
+**Outside work:** long drives, and reading about how distributed systems work under the hood.
 
-![Go](https://img.shields.io/badge/-Go-00ADD8?logo=go&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?logo=kubernetes&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-
-## 💬 Connect with Me
-
-- [LinkedIn](https://linkedin.com/in/kaushalmadani)
-
-## ✈️ Outside of Work
-
-When not coding, I just go on long drive.
-
----
-
-Thanks for stopping by! Feel free to contact for discussion.
+[kaushalmadani.in](https://kaushalmadani.in) · [LinkedIn](https://www.linkedin.com/in/kaushalmadani/)
