@@ -2,7 +2,7 @@
 
 Principal Engineer and Team Lead at [Middleware](https://middleware.io), an observability platform.
 
-I work with the engineering team on complex features and production problems, and set the standards we build to.
+I work with the engineering team on features and production problems, and set the standards we build to.
 
 **Built at Middleware:** a central repo for engineers and AI agents, the on-prem offering, the OpsAI integration, a shared charting component and the data pipeline.
 
