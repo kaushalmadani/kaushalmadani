@@ -6,7 +6,7 @@ I work with the engineering team on features and production problems, and set th
 
 **Built at Middleware:** a central repo for engineers and AI agents, the on-prem offering, the OpsAI integration, a shared charting component and the data pipeline.
 
-**Works with:** Go, React, Node.js, ClickHouse, Kubernetes, AWS, OpenTelemetry
+**Works with:** Go, React, Node.js, AI agents, MCP, ClickHouse, Kubernetes, AWS, OpenTelemetry
 
 **Outside work:** long drives, and reading about how distributed systems work under the hood.
 
